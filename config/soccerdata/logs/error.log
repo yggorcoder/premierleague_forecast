@@ -1,0 +1,969 @@
+ERROR 2026-05-21 10:36:23,373 [_common.py:_download_and_save:527]
+Error while scraping https://www.football-data.co.uk/mmz4281/2324/E0.csv. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 0 TLS Client Error: failed to do request: Get "https://www.football-data.co.uk/mmz4281/2324/E0.csv": tls: failed to verify certificate: x509: certificate signed by unknown authority for url: https://www.football-data.co.uk/mmz4281/2324/E0.csv
+ERROR 2026-05-21 10:36:23,981 [_common.py:_download_and_save:527]
+Error while scraping https://www.football-data.co.uk/mmz4281/2324/E0.csv. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 0 TLS Client Error: failed to do request: Get "https://www.football-data.co.uk/mmz4281/2324/E0.csv": tls: failed to verify certificate: x509: certificate signed by unknown authority for url: https://www.football-data.co.uk/mmz4281/2324/E0.csv
+ERROR 2026-05-21 10:36:24,502 [_common.py:_download_and_save:527]
+Error while scraping https://www.football-data.co.uk/mmz4281/2324/E0.csv. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 0 TLS Client Error: failed to do request: Get "https://www.football-data.co.uk/mmz4281/2324/E0.csv": tls: failed to verify certificate: x509: certificate signed by unknown authority for url: https://www.football-data.co.uk/mmz4281/2324/E0.csv
+ERROR 2026-05-21 10:36:25,018 [_common.py:_download_and_save:527]
+Error while scraping https://www.football-data.co.uk/mmz4281/2324/E0.csv. Retrying... (attempt 4 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 0 TLS Client Error: failed to do request: Get "https://www.football-data.co.uk/mmz4281/2324/E0.csv": tls: failed to verify certificate: x509: certificate signed by unknown authority for url: https://www.football-data.co.uk/mmz4281/2324/E0.csv
+ERROR 2026-05-21 10:36:25,539 [_common.py:_download_and_save:527]
+Error while scraping https://www.football-data.co.uk/mmz4281/2324/E0.csv. Retrying... (attempt 5 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 0 TLS Client Error: failed to do request: Get "https://www.football-data.co.uk/mmz4281/2324/E0.csv": tls: failed to verify certificate: x509: certificate signed by unknown authority for url: https://www.football-data.co.uk/mmz4281/2324/E0.csv
+ERROR 2026-05-28 10:24:40,286 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/. Retrying in 0 seconds... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\fbref.py", line 1031, in _validate_page
+    raise Exception(
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+ERROR 2026-05-28 10:25:17,062 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/. Retrying in 10 seconds... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\fbref.py", line 1031, in _validate_page
+    raise Exception(
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+ERROR 2026-05-28 10:26:11,599 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/. Retrying in 20 seconds... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\fbref.py", line 1031, in _validate_page
+    raise Exception(
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+ERROR 2026-05-28 10:27:22,305 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/. Retrying in 30 seconds... (attempt 4 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\fbref.py", line 1031, in _validate_page
+    raise Exception(
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+ERROR 2026-06-13 10:41:44,373 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/. Retrying in 0 seconds... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\fbref.py", line 1031, in _validate_page
+    raise Exception(
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+ERROR 2026-06-13 10:42:22,102 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/. Retrying in 10 seconds... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\fbref.py", line 1031, in _validate_page
+    raise Exception(
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+ERROR 2026-06-13 10:43:12,023 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/. Retrying in 20 seconds... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\fbref.py", line 1031, in _validate_page
+    raise Exception(
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+ERROR 2026-06-13 10:44:27,675 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/. Retrying in 30 seconds... (attempt 4 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\fbref.py", line 1031, in _validate_page
+    raise Exception(
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+ERROR 2026-06-13 10:45:36,224 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/. Retrying in 40 seconds... (attempt 5 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\fbref.py", line 1031, in _validate_page
+    raise Exception(
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+ERROR 2026-06-13 13:09:46,696 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450905. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450905
+ERROR 2026-06-13 13:09:46,917 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450905. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450905
+ERROR 2026-06-13 13:09:47,130 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450905. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450905
+ERROR 2026-06-13 13:09:47,347 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450905. Retrying... (attempt 4 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450905
+ERROR 2026-06-13 13:09:47,564 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450905. Retrying... (attempt 5 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450905
+ERROR 2026-06-13 13:10:19,528 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450905. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450905
+ERROR 2026-06-13 13:10:19,744 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450905. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450905
+ERROR 2026-06-13 13:10:19,948 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450905. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450905
+ERROR 2026-06-13 13:10:39,020 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450868. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450868
+ERROR 2026-06-13 13:10:39,234 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450868. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450868
+ERROR 2026-06-13 13:10:39,445 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450868. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450868
+ERROR 2026-06-13 13:10:39,658 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450868. Retrying... (attempt 4 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450868
+ERROR 2026-06-13 13:10:39,865 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450868. Retrying... (attempt 5 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450868
+ERROR 2026-06-13 13:10:42,264 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450868. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450868
+ERROR 2026-06-13 13:10:42,472 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450868. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450868
+ERROR 2026-06-13 13:10:42,680 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450868. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450868
+ERROR 2026-06-13 13:10:42,994 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450868. Retrying... (attempt 4 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450868
+ERROR 2026-06-13 13:10:43,203 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450868. Retrying... (attempt 5 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=450868
+ERROR 2026-06-13 13:16:51,743 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513820. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513820
+ERROR 2026-06-13 13:16:51,955 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513820. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513820
+ERROR 2026-06-13 13:16:52,180 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513820. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513820
+ERROR 2026-06-13 13:16:52,413 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513820. Retrying... (attempt 4 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513820
+ERROR 2026-06-13 13:16:52,626 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513820. Retrying... (attempt 5 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513820
+ERROR 2026-06-13 13:16:56,431 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513820. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513820
+ERROR 2026-06-13 13:16:56,646 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513820. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513820
+ERROR 2026-06-13 13:16:56,855 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513820. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513820
+ERROR 2026-06-13 13:16:57,074 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513820. Retrying... (attempt 4 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513820
+ERROR 2026-06-13 13:16:57,292 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513820. Retrying... (attempt 5 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513820
+ERROR 2026-06-13 13:17:50,935 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513751. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513751
+ERROR 2026-06-13 13:17:51,145 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513751. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513751
+ERROR 2026-06-13 13:17:51,358 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513751. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513751
+ERROR 2026-06-13 13:17:51,573 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513751. Retrying... (attempt 4 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513751
+ERROR 2026-06-13 13:17:51,791 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513751. Retrying... (attempt 5 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513751
+ERROR 2026-06-13 13:17:54,806 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513751. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513751
+ERROR 2026-06-13 13:17:55,021 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513751. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513751
+ERROR 2026-06-13 13:17:55,243 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513751. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513751
+ERROR 2026-06-13 13:17:55,457 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513751. Retrying... (attempt 4 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513751
+ERROR 2026-06-13 13:17:55,666 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513751. Retrying... (attempt 5 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513751
+ERROR 2026-06-13 13:17:57,108 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513758. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513758
+ERROR 2026-06-13 13:17:57,322 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513758. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513758
+ERROR 2026-06-13 13:17:57,541 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513758. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513758
+ERROR 2026-06-13 13:17:57,765 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513758. Retrying... (attempt 4 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513758
+ERROR 2026-06-13 13:17:57,963 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513758. Retrying... (attempt 5 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=513758
+ERROR 2026-06-13 13:22:36,191 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683
+ERROR 2026-06-13 13:22:36,483 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683
+ERROR 2026-06-13 13:22:36,692 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683
+ERROR 2026-06-13 13:22:36,896 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683. Retrying... (attempt 4 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683
+ERROR 2026-06-13 13:22:37,108 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683. Retrying... (attempt 5 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683
+ERROR 2026-06-13 13:22:40,290 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683
+ERROR 2026-06-13 13:22:40,502 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683
+ERROR 2026-06-13 13:22:40,711 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683
+ERROR 2026-06-13 13:22:40,921 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683. Retrying... (attempt 4 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683
+ERROR 2026-06-13 13:22:41,136 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683. Retrying... (attempt 5 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683
+ERROR 2026-06-13 13:22:41,869 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541675. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541675
+ERROR 2026-06-13 13:22:42,078 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541675. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541675
+ERROR 2026-06-13 13:22:42,285 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541675. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541675
+ERROR 2026-06-13 13:22:42,552 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541675. Retrying... (attempt 4 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541675
+ERROR 2026-06-13 13:22:42,763 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541675. Retrying... (attempt 5 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541675
+ERROR 2026-06-13 13:22:43,522 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541684. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541684
+ERROR 2026-06-13 13:22:43,728 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541684. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541684
+ERROR 2026-06-13 13:22:43,958 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541684. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541684
+ERROR 2026-06-13 13:22:44,167 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541684. Retrying... (attempt 4 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541684
+ERROR 2026-06-13 13:22:44,374 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541684. Retrying... (attempt 5 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541684
+ERROR 2026-06-13 13:22:46,629 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541682. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541682
+ERROR 2026-06-13 13:22:46,939 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541682. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541682
+ERROR 2026-06-13 13:22:47,208 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541682. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541682
+ERROR 2026-06-13 13:22:47,452 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541682. Retrying... (attempt 4 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541682
+ERROR 2026-06-13 13:22:47,759 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541682. Retrying... (attempt 5 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541682
+ERROR 2026-06-13 13:22:48,604 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541677. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541677
+ERROR 2026-06-13 13:22:48,838 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541677. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541677
+ERROR 2026-06-13 13:22:49,047 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541677. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541677
+ERROR 2026-06-13 13:22:49,250 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541677. Retrying... (attempt 4 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541677
+ERROR 2026-06-13 13:22:49,460 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541677. Retrying... (attempt 5 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541677
+ERROR 2026-06-13 13:22:50,884 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541673. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541673
+ERROR 2026-06-13 13:22:51,098 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541673. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541673
+ERROR 2026-06-13 13:22:51,307 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541673. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541673
+ERROR 2026-06-13 13:22:51,564 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541673. Retrying... (attempt 4 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541673
+ERROR 2026-06-13 13:22:51,776 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541673. Retrying... (attempt 5 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541673
+ERROR 2026-06-13 13:22:52,502 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541672. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541672
+ERROR 2026-06-13 13:22:52,711 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541672. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541672
+ERROR 2026-06-13 13:22:52,920 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541672. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541672
+ERROR 2026-06-13 13:22:53,130 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541672. Retrying... (attempt 4 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541672
+ERROR 2026-06-13 13:22:53,359 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541672. Retrying... (attempt 5 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541672
+ERROR 2026-06-13 13:25:10,169 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683
+ERROR 2026-06-13 13:25:10,377 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683
+ERROR 2026-06-13 13:25:10,586 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541683
+ERROR 2026-06-13 13:25:11,273 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541675. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541675
+ERROR 2026-06-13 13:25:11,538 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541675. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541675
+ERROR 2026-06-13 13:25:11,744 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541675. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541675
+ERROR 2026-06-13 13:25:12,649 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541684. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541684
+ERROR 2026-06-13 13:25:12,876 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541684. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541684
+ERROR 2026-06-13 13:25:13,564 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541682. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541682
+ERROR 2026-06-13 13:25:13,785 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541682. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541682
+ERROR 2026-06-13 13:25:14,545 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541677. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541677
+ERROR 2026-06-13 13:25:14,807 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541677. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541677
+ERROR 2026-06-13 13:25:15,481 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541673. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541673
+ERROR 2026-06-13 13:25:15,687 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541673. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541673
+ERROR 2026-06-13 13:25:15,891 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541673. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541673
+ERROR 2026-06-13 13:25:16,434 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541672. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541672
+ERROR 2026-06-13 13:25:16,642 [_common.py:_download_and_save:527]
+Error while scraping http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541672. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\tls_requests\models\response.py", line 207, in raise_for_status
+    raise HTTPError(
+tls_requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: http://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=541672
+ERROR 2026-06-13 13:57:29,673 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/. Retrying in 0 seconds... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\fbref.py", line 1031, in _validate_page
+    raise Exception(
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+ERROR 2026-06-13 13:58:05,511 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/. Retrying in 10 seconds... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\fbref.py", line 1031, in _validate_page
+    raise Exception(
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+ERROR 2026-06-13 13:58:50,461 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/. Retrying in 20 seconds... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\fbref.py", line 1031, in _validate_page
+    raise Exception(
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+ERROR 2026-06-13 13:59:45,182 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/. Retrying in 30 seconds... (attempt 4 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\fbref.py", line 1031, in _validate_page
+    raise Exception(
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+ERROR 2026-06-13 14:00:50,241 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/. Retrying in 40 seconds... (attempt 5 of 5).
+Traceback (most recent call last):
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\dev\futebol_proj\.venv\Lib\site-packages\soccerdata\fbref.py", line 1031, in _validate_page
+    raise Exception(
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+ERROR 2026-06-13 14:51:31,042 [main.py:comando_buscar_fixtures:134]
+Nenhum jogo futuro sem placar encontrado (tentado: [2025, 2026]). A temporada 25/26 já terminou (jun/2026). O feed 26/27 (epl-2026) ainda não está publicado no Fixture Download — volte a rodar após ~agosto/2026 ou importe um CSV manual.
+

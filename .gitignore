@@ -1,0 +1,43 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Variáveis de ambiente e segredos
+.env
+*.pem
+
+# Cache de dados brutos (manter estrutura, ignorar conteúdo sensível)
+data/raw/*
+data/cache/*
+!data/raw/.gitkeep
+!data/cache/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs e SO
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Banco local de desenvolvimento
+*.db
+*.sqlite3
+
+# Modelos treinados (manter diretório)
+data/models/*
+!data/models/.gitkeep
